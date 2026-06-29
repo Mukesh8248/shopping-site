@@ -18,3 +18,7 @@ A simple online shopping site built with **HTML, CSS, and JavaScript**.
 1. Clone the repository:
    ```bash
    git clone https://github.com/mukesh8248/shopping-site.git
+
+## 🌐 Live Demo
+Check out the project here: [Shopping Site Demo](https://mukesh8248.github.io/shopping-site/)
+
